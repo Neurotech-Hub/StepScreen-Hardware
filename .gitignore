@@ -15,6 +15,7 @@ KiCad/**/output/
 KiCad/backups/
 *.kicad_prl
 *.lck
+*.net
 *-backups/
 .history/
 

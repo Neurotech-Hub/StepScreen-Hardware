@@ -37,7 +37,7 @@ Stock figures from `scripts/stock_report.py` (refresh periodically).
 | U3 | RTC | PCF8523T | SOIC-8 | C2651516 | 568-5306-1-ND | ~56k | fitted |
 | U4 | USB ESD | **TPD2E2U06DCKR-TP** | SOT-323 | **C5350871** | 296-TPD2E2U06DCKRCT-ND (TI backup) | ~37k | **fitted** (replaces C1855726 @ 0 stock) |
 | U5 | MCU | ATSAMD21G18A-M | QFN-48 | C966903 | ATSAMD21G18A-MU-ND | 4187 | fitted |
-| U6 | 3.3 V buck | AP63203WU | TSOT-23-6 | C5248536 | 31-AP63203QWU-7CT-ND | **0** | fitted — **stock risk** |
+| U6 | 3.3 V buck (adj., R21/R22 divider) | SCT2332TVBR | TSOT-23-6 | C509069 | — | ~9.8k | fitted (replaces AP63203, was 0 stock) |
 | U8 | Quad buffer | SN74ACT125PWR | TSSOP-14 | — | 296-SN74ACT125PWRCT-ND | — | **locked_dnp** |
 | U9 | 5 V LDO | MCP1792T-5002H/DB | SOT-223 | — | MCP1792T-5002H/DBCT-ND | — | **locked_dnp** |
 | X3 | JST SH / STEMMA | JSTPH | BM04B-SRSS | C160390 | — | 5 | **locked_dnp** (need DK) |
@@ -45,7 +45,7 @@ Stock figures from `scripts/stock_report.py` (refresh periodically).
 
 ## Attention list
 
-1. **U6** — AP63203 LCSC still **JLC stock 0**; SCT2332 (C509069) is the candidate swap (needs FB divider + L retune). **U4** resolved → **C5350871**.
+1. **U6** swapped to SCT2332 (C509069, in stock). **L1** retuned to 6.8 µH CENKER CKCS6045 (C354631) for 400 kHz; PCB footprint/3D model still Bourns SRN6028 (4.5 mm real height). **U4** resolved → **C5350871**.
 2. **U1** — fitted module with no LCSC/DigiKey PN yet.
 3. **DNP DigiKey kit:** U8, U9, D1/Q1 (OPB100 pair fields), plus U2 / J8 / X3 still missing DigiKey PNs.
 4. **DNP passives:** C20/C21 (no LCSC), C22, R18 — confirm intentional.
