@@ -1,0 +1,56 @@
+ref,mpn,description,package_expected,lcsc_id,lcsc_mpn,digikey_pn,import_scope,jlc_stock,status,notes
+BT1,1056,1056,BAT_1056-CR1220,C238068,,36-1056-ND,specialized,1759,fitted,On schematic with LCSC for JLCPCB; CAD lib stepscreen:1056
+D1,LED,Light emitting diode,,,,OPB100-EZ,specialized,,locked_dnp,DNP on schematic; DigiKey kit / hand-place if build needs it
+D2,LED,Light emitting diode,LED_0805_2012Metric,C2297,,,specialized,2908551,fitted,On schematic with LCSC for JLCPCB
+D3,LED,Light emitting diode,LED_0805_2012Metric,C2296,,,specialized,434030,fitted,On schematic with LCSC for JLCPCB
+D4,SS34,"40V 3A Schottky Diode, SMA",D_SMA,C432300,,5399-SS34CT-ND,specialized,47083,fitted,On schematic with LCSC for JLCPCB
+D5,SS14,"40V 1A Schottky Diode, SMA",D_SMA,C437199,,SS14CT-ND,specialized,221975,fitted,On schematic with LCSC for JLCPCB
+D6,SS34,"40V 3A Schottky Diode, SMA",D_SMA,C432300,,5399-SS34CT-ND,specialized,47083,fitted,On schematic with LCSC for JLCPCB
+D7,SMAJ13A,"400W unidirectional Transient Voltage Suppressor, 13.0Vr, SMA(DO-214AC)",D_SMA,C10764,,SMAJ13ALFCT-ND,specialized,3317,fitted,On schematic with LCSC for JLCPCB
+D8,SS14,"40V 1A Schottky Diode, SMA",D_SMA,C437199,,SS14CT-ND,specialized,221975,fitted,On schematic with LCSC for JLCPCB
+J1,54-00166,BarrelJack_Tensility_2.1mm,BarrelJack_Tensility-54-00166_2.1mm,,,839-54-00166-ND,specialized,,digikey_only,"Fitted; DigiKey PN present, no LCSC — confirm JLC alt or hand-place; CAD lib stepscreen:BarrelJack_Tensility_2.1mm"
+J2,Conn_01x02_Pin,"Generic connector, single row, 01x02, script generated",PinHeader_1x02_P2.54mm_Horizontal,C19190475,,,specialized,7939,fitted,On schematic with LCSC for JLCPCB
+J3,Conn_01x02_Pin,"Generic connector, single row, 01x02, script generated",PinHeader_1x02_P2.54mm_Horizontal,C19190475,,,specialized,7939,fitted,On schematic with LCSC for JLCPCB
+J4,Conn_01x04_Pin,"Generic connector, single row, 01x04, script generated","TerminalBlock_Phoenix_MPT-0,5-4-2.54_1x04_P2.54mm_Horizontal",C3816889,,277-1275-ND,specialized,1716,fitted,On schematic with LCSC for JLCPCB
+J5,MicroSD-MSD-1-A,Micro SD Card Socket with one card detection pin,MicroSD-MSD-1-A,C91145,,2223-MSD-1-ACT-ND,specialized,118712,fitted,On schematic with LCSC for JLCPCB; CAD lib stepscreen:MicroSD-MSD-1-A
+J7,Conn_01x03_Pin,"Generic connector, single row, 01x03, script generated",PinHeader_1x03_P2.54mm_Horizontal,C706866,,,specialized,1452,fitted,On schematic with LCSC for JLCPCB
+J8,Conn_01x05_Pin,"Generic connector, single row, 01x05, script generated",PinHeader_1x05_P2.54mm_Vertical,,,,specialized,,locked_dnp,DNP on schematic; DigiKey kit / hand-place if build needs it; DigiKey PN still needed
+J9,Conn_01x02_Pin,Conn_01x02_Pin,PinHeader_1x02_P2.54mm_Horizontal,C19190475,,,specialized,7939,fitted,On schematic with LCSC for JLCPCB
+J10,Conn_01x04_Socket,"Generic connector, single row, 01x04, script generated",STEMMA_QT_4,C160404,,455-SM04B-SRSS-TBCT-ND,specialized,42941,fitted,On schematic with LCSC for JLCPCB
+J11,TYPE-C-31-M-12,USB-C receptacle TYPE-C-31-M-12,HRO_TYPE-USB-C-31-M-12,C165948,,2073-USB4105-GF-ACT-ND,specialized,436873,fitted,On schematic with LCSC for JLCPCB; CAD lib stepscreen:TYPE-USB-C-31-M-12
+JP1,Jumper_2_Open,"Jumper, 2-pole, open",SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm,,,,mechanical,,skip_import,PCB solder jumper — not a purchasable BOM line
+JP2,Jumper_2_Open,"Jumper, 2-pole, open",SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm,,,,mechanical,,skip_import,PCB solder jumper — not a purchasable BOM line
+JP3,Jumper_2_Open,"Jumper, 2-pole, open",SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm,,,,mechanical,,skip_import,PCB solder jumper — not a purchasable BOM line
+JP4,Jumper_2_Open,"Jumper, 2-pole, open",SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm,,,,mechanical,,skip_import,PCB solder jumper — not a purchasable BOM line
+Q1,BPW40,Phototransistor NPN,LED_D5.0mm_Clear,,,OPB100-SZ,specialized,,locked_dnp,DNP on schematic; DigiKey kit / hand-place if build needs it
+Q3,AO3400A,"30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23",SOT-23,C20917,,785-1000-1-ND,specialized,1369752,fitted,On schematic with LCSC for JLCPCB
+S1,SW_TallPushbuttonSPST,SW_TallPushbuttonSPST,SW_TallPushbuttonSPST,C223761,,2223-TS02-66-130-BK-100-SCR-D-ND,specialized,554,fitted,On schematic with LCSC for JLCPCB; CAD lib stepscreen:SW_TallPushbuttonSPST
+U1,TMC2209 SILENTSTEPSTICK,TMC2209 SilentStepStick stepper driver module,MODULE_TMC2209_SILENTSTEPSTICK,,,,specialized,,pending_sourcing,Fitted but no LCSC/DigiKey yet; CAD lib stepscreen:TMC2209_BIGTREETECH
+U2,1.3-inch OLED Module EC11 Rotary Encoder,1.3-inch OLED Module EC11 Rotary Encoder,1.3-inch OLED Module EC11 Rotary Encoder,,,,specialized,,locked_dnp,DNP on schematic; DigiKey kit / hand-place if build needs it; DigiKey PN still needed; CAD lib stepscreen:1.3-inch_OLED_Module_EC11
+U3,PCF8523T,"Realtime Clock/Calendar I2C Interface, SOIC-8",SOIC-8_3.9x4.9mm_P1.27mm,C2651516,,568-5306-1-ND,specialized,55980,fitted,On schematic with LCSC for JLCPCB
+U4,TPD2E2U06DCKR-TP,Dual-channel USB ESD (JLC TECH PUBLIC alt for TI TPD2E2U06DCK),SOT-323,C5350871,TPD2E2U06DCKR-TP,296-TPD2E2U06DCKRCT-ND,specialized,36675,fitted,Replaced C1855726 (stock 0); footprint SOT-323_SC-70 retained; DigiKey=TI authentic backup
+U5,ATSAMD21G18A-M,"SAM D21 Microchip SMART ARM-based Flash MCU, 48Mhz, 256K Flash, 32K SRAM, QFN-48",QFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm,C966903,,ATSAMD21G18A-MU-ND,specialized,4187,fitted,On schematic with LCSC for JLCPCB
+U6,AP63203WU,"2A, 1.1MHz Buck DC/DC Converter, fixed 3.3V output voltage, TSOT-23-6",TSOT-23-6,C5248536,,31-AP63203QWU-7CT-ND,specialized,0,fitted,On schematic with LCSC for JLCPCB
+U8,SN74ACT125PWR,Quad buffer 3-State outputs,TSSOP-14_4.4x5mm_P0.65mm,,,296-SN74ACT125PWRCT-ND,specialized,,locked_dnp,DNP on schematic; DigiKey kit / hand-place if build needs it
+U9,MCP1792x-5002xDB,"Low Quiescent Current LDO Regulator, 4.5-55V input, 5.0V, 100mA, SOT-223",SOT-223-3_TabPin2,,,MCP1792T-5002H/DBCT-ND,specialized,,locked_dnp,DNP on schematic; DigiKey kit / hand-place if build needs it
+X3,JSTPH,JSTPH,BM04B-SRSS-TB_JST-SH-STEMMA-QT,C160390,,,specialized,5,locked_dnp,DNP on schematic; DigiKey kit / hand-place if build needs it; DigiKey PN still needed
+Y1,32.768,Two pin crystal,XTAL_ECS-.327-7-34R-TR,C94674,,XC2126CT-ND,specialized,4573,fitted,On schematic with LCSC for JLCPCB
+Y2,32.768,Two pin crystal,XTAL_ECS-.327-7-34R-TR,C94674,,XC2126CT-ND,specialized,4573,fitted,On schematic with LCSC for JLCPCB
+C1,100uF,100uF passive group,CP_Radial_D6.3mm_P2.50mm,C48935385,,1189-1300-ND,passive,,skip_import,KiCad Device passive; not easyeda2kicad-imported; LCSC on schematic for JLC Basic/Extended pick
+"C10,C11",1uF,1uF passive group,C_0603_1608Metric,C1592,,399-C0603C105K4RACTUCT-ND,passive,,skip_import,KiCad Device passive; not easyeda2kicad-imported; LCSC on schematic for JLC Basic/Extended pick
+"C2,C3,C13,C14,C15,C16,C18,C19,C40",100nF,100nF passive group,C_0603_1608Metric,C1590,,1276-CL10E104KC8VPNCCT-ND,passive,,skip_import,KiCad Device passive; not easyeda2kicad-imported; LCSC on schematic for JLC Basic/Extended pick
+"C20,C21",4.7uF,4.7uF passive group,C_0603_1608Metric,,,,passive,,locked_dnp,KiCad Device passive; not easyeda2kicad-imported; DNP on schematic; No LCSC/DigiKey on DNP caps — populate or remove
+C22,100nF,100nF passive group,C_0603_1608Metric,C1590,,1276-CL10E104KC8VPNCCT-ND,passive,,locked_dnp,KiCad Device passive; not easyeda2kicad-imported; DNP on schematic
+"C4,C5",22uF,22uF passive group,C_1206_3216Metric,C12891,,1276-2728-1-ND,passive,,skip_import,KiCad Device passive; not easyeda2kicad-imported; LCSC on schematic for JLC Basic/Extended pick
+"C6,C12,C17",10uF,10uF passive group,C_1206_3216Metric,C13585,,445-4052-1-ND,passive,,skip_import,KiCad Device passive; not easyeda2kicad-imported; LCSC on schematic for JLC Basic/Extended pick
+C7,3.3uF,3.3uF passive group,C_0603_1608Metric,C51412,,445-7476-1-ND,passive,,skip_import,KiCad Device passive; not easyeda2kicad-imported; LCSC on schematic for JLC Basic/Extended pick
+"C8,C9",10pF,10pF passive group,C_0603_1608Metric,C1634,,399-C0603C100J5GACTUCT-ND,passive,,skip_import,KiCad Device passive; not easyeda2kicad-imported; LCSC on schematic for JLC Basic/Extended pick
+L1,3.9uH,3.9uH passive group,L_Bourns-SRN6028,C5868202,,118-SRN6028C-3R9MCT-ND,passive,,skip_import,KiCad Device passive; not easyeda2kicad-imported; LCSC on schematic for JLC Basic/Extended pick
+"R1,R7,R8,R11",220,220 passive group,R_0603_1608Metric,C22962,,,passive,,skip_import,KiCad Device passive; not easyeda2kicad-imported; LCSC on schematic for JLC Basic/Extended pick
+R10,100k,100k passive group,R_0603_1608Metric,C14675,,311-100KHRCT-ND,passive,,skip_import,KiCad Device passive; not easyeda2kicad-imported; LCSC on schematic for JLC Basic/Extended pick
+R17,0,0 passive group,R_0805_2012Metric,C17477,,RMCF0805ZT0R00CT-ND,passive,,skip_import,KiCad Device passive; not easyeda2kicad-imported; LCSC on schematic for JLC Basic/Extended pick
+R18,0,0 passive group,R_0805_2012Metric,C17477,,RMCF0805ZT0R00CT-ND,passive,,locked_dnp,KiCad Device passive; not easyeda2kicad-imported; DNP on schematic
+"R2,R3,R4,R5,R6,R12,R14,R15,R20",10k,10k passive group,R_0603_1608Metric,C25804,,311-10.0KHRCT-ND,passive,,skip_import,KiCad Device passive; not easyeda2kicad-imported; LCSC on schematic for JLC Basic/Extended pick
+"R26,R27",5.1k,5.1k passive group,R_0603_1608Metric,C23186,,,passive,,skip_import,KiCad Device passive; not easyeda2kicad-imported; LCSC on schematic for JLC Basic/Extended pick
+"R9,R13,R16,R19",1k,1k passive group,R_0603_1608Metric,C21190,,541-1.00KHCT-ND,passive,,skip_import,KiCad Device passive; not easyeda2kicad-imported; LCSC on schematic for JLC Basic/Extended pick
+"H1,H2,H3,H4,TP1,TP2,TP3,TP4",,Mounting holes / testpoints,fab feature,,,,mechanical,,skip_import,Not purchasable SMT; H4 DNP=H4

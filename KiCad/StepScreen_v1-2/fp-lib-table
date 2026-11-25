@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "stepscreen")(type "KiCad")(uri "${KIPRJMOD}/libs/stepscreen.pretty")(options "")(descr "StepScreen LCSC/EasyEDA footprints"))
+)

@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# KiCad / easyeda2kicad local caches & autosaves
+.easyeda_cache/
+KiCad/**/.easyeda_cache/
+KiCad/**/.kicad-mcp/
+KiCad/**/output/
+KiCad/backups/
+*.kicad_prl
+*.lck
+*-backups/
+.history/
+
+# Editor / agent local
+.cursor/*.log
