@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "stepscreen")(type "KiCad")(uri "${KIPRJMOD}/libs/stepscreen.kicad_sym")(options "")(descr "StepScreen LCSC/EasyEDA imports"))
+)

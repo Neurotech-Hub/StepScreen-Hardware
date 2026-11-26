@@ -1,0 +1,289 @@
+(footprint "BAT_1056-CR1220"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "BT1"
+		(at -6.335 -9.145 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c3b695b6-fa01-4017-b78f-3c97db508096")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "1056"
+		(at -4.43 9.125 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a57ec0bb-941e-462a-9e64-c10995f1211d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -0.009999 -0.01 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8688c85a-0054-4215-920e-565fa73e2dff")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -0.009999 -0.01 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5f9725ea-49bb-4161-aa3f-ce852d5997d4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "Keystone Electronics"
+		(at 96.221721 -95.604481 320)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "45e6f5fc-e3a1-4a43-9f23-069c2e67aa9a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MAXIMUM_PACKAGE_HEIGHT" "3.99 mm"
+		(at 96.221721 -95.604481 320)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d324c148-ce26-4b97-8bdb-7316c1f4d13f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PARTREV" "C"
+		(at 96.221721 -95.604481 320)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "15eafcf4-96c6-4982-841e-ba2aa0a08e33")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "STANDARD" "Manufacturer recommendations"
+		(at 96.221721 -95.604481 320)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "854aa279-4efe-4156-bd8a-9dd1b1895977")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Digikey" "952-1745-1-ND"
+		(at -0.009999 -0.01 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bdc04a4f-271c-4bc1-b8f2-32b99d710220")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" ""
+		(at -0.009999 -0.01 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d6d046c6-ed08-451b-abe3-fc9d1e4a4d1e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer Part#" ""
+		(at -0.009999 -0.01 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1595fcce-0068-44ab-96c7-fb106bbf5edc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Macrofab" ""
+		(at -0.009999 -0.01 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "42ff5ddf-6555-4268-b1e0-93234bb3baa4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLCPCB" ""
+		(at -0.009999 -0.01 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a2553928-b3ea-4c1c-a212-53857bd8acdb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -7.495 -7.486308)
+		(end 0.01 7.46631)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "34e75ef5-ed23-4ae5-97d8-8a41e9039cc5")
+	)
+	(fp_circle
+		(center 0.01 -0.009999)
+		(end 5.95 4.53)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c18657f7-34f5-48ba-ad99-db6fd6b2b58c")
+	)
+	(pad "" np_thru_hole circle
+		(at -3.790002 -0.63 180)
+		(size 1.3 1.3)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "472e1ed1-1821-4c3b-b0a2-80ce5d95d471")
+	)
+	(pad "" np_thru_hole circle
+		(at 3.71 -0.63 180)
+		(size 1 1)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "018a3ed1-4358-4694-b146-037f06ab851e")
+	)
+	(pad "+" smd rect
+		(at -7.959999 -0.01)
+		(size 5 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "44aada5a-c0a9-4e68-9ecb-f7475c75b89e")
+	)
+	(pad "-" smd rect
+		(at 7.84 -0.009999)
+		(size 5 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9f66ed28-b58f-4479-8fcc-0d7a9898bdcf")
+	)
+	(zone
+		(layer "F.Mask")
+		(uuid "46ca2502-cb94-4610-90d0-61ecfb0cd24e")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 135.24 81.415) (xy 134.64 81.415001) (xy 134.639999 81.190001) (xy 135.24 81.19)
+			)
+		)
+	)
+	(zone
+		(layer "F.Mask")
+		(uuid "f497a075-f21b-4ce2-bd7f-7955f7b08da3")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 150.84 81.940001) (xy 150.64 81.94) (xy 150.64 80.715) (xy 150.84 80.715)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/stepscreen.3dshapes/Coin-Cell-Holder.STEP"
+		(offset
+			(xyz 0.24 0.01 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 90)
+		)
+	)
+)

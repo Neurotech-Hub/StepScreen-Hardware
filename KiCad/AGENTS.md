@@ -83,6 +83,8 @@ CLI: `uv` / `kicad-mcp-pro` on `PATH`. Run `kicad-mcp-pro doctor` after KiCad pa
 
 ## Vendored custom CAD (UUID-safe)
 
+`StepScreen_v1-1/` is an **archive** of the shipped board. Same UUID-safe retarget to project `libs/stepscreen.*` (copied from v1-2) so it opens without global `0_NeurotechHub` / `USER` / `FED4`. Do not treat v1-1 as the active design — agents work on `StepScreen_v1-2` only.
+
 Former global libs (`0_NeurotechHub`, `USER`, `FED4`) are vendored into `libs/stepscreen.*`. Schematic symbols keep their **UUIDs**; PCB instances link by that UUID `path`, not by library nickname.
 
 **Already-routed board policy:** schematic + PCB footprint strings were retargeted to `stepscreen:…` **in place** (UUIDs and `(at …)` preserved). After pulling these changes:
